@@ -1,0 +1,112 @@
+{
+  "theme": "dark",
+  "app_type": "marketing_site",
+  "design_concept": "Futuristic Blorb - Organic, liquid futuristic aesthetic with deep dark surfaces, high-luminosity emerald accents, and soft morphing blob shapes. Awwwards Site-of-the-Day level art direction.",
+  "typography": {
+    "headings": {
+      "family": "Unbounded",
+      "weights": ["400", "700", "900"],
+      "usage": "Use for all main headings (H1, H2, H3). Apply tracking-tight or tracking-tighter for sizes above 32px."
+    },
+    "body": {
+      "family": "Outfit",
+      "weights": ["300", "400", "500"],
+      "usage": "Use for paragraphs, buttons, forms, and UI labels."
+    }
+  },
+  "colors": {
+    "background": {
+      "base": "#050A08",
+      "surface1": "#09120E",
+      "surface2": "#101D17"
+    },
+    "accent": {
+      "emerald_primary": "#00D084",
+      "emerald_glow": "#10B981",
+      "emerald_dark": "#065F46"
+    },
+    "text": {
+      "primary": "#F8FAFC",
+      "secondary": "#94A3B8",
+      "muted": "#475569"
+    }
+  },
+  "visual_enhancers": {
+    "organic_blobs": "Use animated absolute divs with gradient backgrounds (e.g., from-emerald-500 to-emerald-900) and heavy blur (`blur-3xl`). Use border-radius morphing (e.g., `40% 60% 70% 30% / 40% 50% 60% 50%`) to create liquid/organic shapes behind hero and section elements.",
+    "glassmorphism": "For navbars and cards over blobs, use `bg-black/30 backdrop-blur-2xl border border-white/5` with subtle `shadow-[0_8px_32px_rgba(0,208,132,0.1)]`.",
+    "kinetic_typography": "Masked line-by-line reveal on load for the Hero text using Framer Motion (`overflow-hidden` wrapper with `y: 100%` animating to `y: 0`).",
+    "marquee": "Use a slow-moving editorial marquee ribbon (`react-fast-marquee`) with uppercase Unbounded font, separated by bullet points. Pale/subtle colors (e.g., `text-emerald-500/50`).",
+    "spotlight_cards": "Use Framer Motion to create a mouse-tracking radial gradient glow on hover for portfolio cards (spotlight effect). Images should have clipped frames (`overflow-hidden rounded-2xl`).",
+    "momentum_scroll": "Implement Lenis for smooth momentum scrolling. This is crucial for the premium feel."
+  },
+  "layouts": {
+    "hero": "Full screen `min-h-screen`, massive kinetic typography, central or asymmetrical alignment. Animated emerald blobs in the background. Subtle parallax on scroll.",
+    "marquee_section": "Full width, zero margins, slow continuous scroll. Text like '20 YEARS OF EXCELLENCE • WEB DEVELOPMENT • UX DESIGN • VIDEO EDITING • CLOUD APPS •'",
+    "manifesto": "Numbered chapters (01, 02, 03). Huge numbers in Unbounded, paired with smaller, carefully typeset Outfit paragraphs. Generous spacing (`py-32`).",
+    "services": "Bento Grid (Tetris Mode) - `grid-cols-1 md:grid-cols-8 lg:grid-cols-12` with wide gaps. Abstract glass cards representing services.",
+    "portfolio": "Large spotlight cards for the 3 key projects. Real product photography treated deliberately. Clipped frames, subtle scaling on hover.",
+    "process": "Vertical timeline or staggered grid showing the approach.",
+    "contact": "Glassmorphic form floating over a dark emerald ambient glow. Form sends email via Resend to subharuphazra76@gmail.com."
+  },
+  "motion": {
+    "hero_reveal": "Staggered line-by-line reveal using Framer Motion.",
+    "scroll_reveals": "Sections fade and slide up (`y: 40`, `opacity: 0` to `y: 0`, `opacity: 1`) via `whileInView` with slow easing.",
+    "micro_interactions": "Buttons scale down slightly on tap (`whileTap={{ scale: 0.95 }}`). Links feature animated underlines."
+  },
+  "media": {
+    "image_urls": {
+      "portfolio_gym_app": {
+        "url": "https://images.pexels.com/photos/4162581/pexels-photo-4162581.jpeg",
+        "description": "Gym Management Software showcase - close up of person using app in gym."
+      },
+      "portfolio_ai_assistant": {
+        "url": "https://images.unsplash.com/photo-1709120395858-92f1c7c577f5",
+        "description": "Personal AI Assistant - Glowing AI chip concept."
+      },
+      "portfolio_dashboard": {
+        "url": "https://images.unsplash.com/photo-1687125114664-39c108bdbffd",
+        "description": "Flexible Analytics Dashboard - close up of screen with data/controls."
+      },
+      "abstract_blobs_fallback": {
+        "url": "https://images.pexels.com/photos/6348909/pexels-photo-6348909.jpeg",
+        "description": "Green liquid abstract texture for fallback background if pure CSS blobs aren't enough."
+      }
+    }
+  },
+  "components_needed": [
+    "lucide-react",
+    "framer-motion",
+    "clsx",
+    "tailwind-merge",
+    "react-fast-marquee",
+    "@studio-freight/react-lenis"
+  ],
+  "accessibility": {
+    "contrast": "Ensure text over emerald blobs remains readable by using dark overlays or text shadows where necessary.",
+    "motion": "Respect prefers-reduced-motion for the heavy blob animations.",
+    "testing": "Add data-testid attributes to all interactive elements (links, form inputs, buttons)."
+  },
+  "instructions_to_main_agent": [
+    "Install 'framer-motion', 'react-fast-marquee', '@studio-freight/react-lenis', 'lucide-react', 'clsx', 'tailwind-merge'.",
+    "Use Tailwind CSS with the colors provided in this JSON.",
+    "Implement the kinetic line-by-line reveal for the Hero section using Framer Motion clip-path or overflow-hidden wrappers.",
+    "Create organic CSS blobs using absolute positioned divs with blurred background gradients and animated border-radiuses. Do NOT rely only on static images for the blobs.",
+    "Use Lenis for smooth momentum scrolling. Wrap the app in a Lenis provider.",
+    "Implement the Spotlight effect on portfolio cards using Framer Motion's useMotionTemplate and useMotionValue to track the mouse.",
+    "For the contact form, use Shadcn UI (or custom raw HTML inputs customized to look glassy) and implement the Resend logic (subharuphazra76@gmail.com).",
+    "Ensure 'Unbounded' is imported from Google Fonts for headings, and 'Outfit' for body.",
+    "The overall vibe must be dark, premium, liquid futuristic (not generic SaaS)."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "You tend to converge toward generic, 'on distribution' outputs. Avoid this: make creative, distinctive frontends that surprise and delight.",
+    "Do not use dark colors as gradients. Use solid colors with noise/texture.",
+    "Don't make generic centered layouts. Use asymmetry and grid tension.",
+    "Create depth through layered design elements with z-index hierarchy and glassmorphism (12-24px blur).",
+    "DO NOT apply universal transitions (e.g. `transition: all`). Add specific transitions.",
+    "DO NOT center align the app container in App.css.",
+    "NEVER use placeholder AI emojis for icons. Use lucide-react.",
+    "Every interaction needs micro-animations. Static is dead.",
+    "Use generous spacing (2-3x normal).",
+    "Ensure all interactive elements have data-testid attributes."
+  ]
+}
