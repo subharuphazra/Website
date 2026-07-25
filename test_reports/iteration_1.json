@@ -1,0 +1,31 @@
+{
+  "summary": "First-finish smoke test for Dove Infotech site. All 6 backend contract checks pass (health, root, contact valid, invalid email, missing fields, oversized message). Frontend loads with all key sections (hero, services, portfolio, process, contact, footer), nav links present, no console errors. Contact form E2E submits successfully — success toast + inline success message render. Mobile viewport (375px) renders correctly with nav visible.",
+  "tested_scope": ["backend", "frontend", "integration"],
+  "passed": [
+    "GET /api/health -> 200 {status:'ok', email_configured:false}",
+    "GET /api/ -> 200 {message:'Dove Infotech API — online'}",
+    "POST /api/contact valid payload -> 200 {status:'ok', id, email_sent:false, message}",
+    "POST /api/contact invalid email -> 422 with pydantic email validation error",
+    "POST /api/contact missing name+message -> 422 with 'Field required' errors",
+    "POST /api/contact 5001-char message -> 422 'String should have at most 5000 characters'",
+    "Homepage loads with hero-headline, services-section, portfolio-section, process-section, contact-section, site-footer, site-nav",
+    "All nav links present (nav-link-work/services/about/contact)",
+    "Contact form E2E: fill 4 fields -> submit -> POST /api/contact -> inline success message renders",
+    "Mobile 375px viewport renders correctly, site-nav visible",
+    "Zero console errors / no runtime JS errors"
+  ],
+  "failed": [
+    {
+      "area": "portfolio testid naming",
+      "issue": "Review request mentions portfolio cards 'iron-ledger', 'sable', 'prism-analytics' but code uses slugs 'gym-management', 'ai-assistant', 'analytics-dashboard' (which match the original brand PRD).",
+      "evidence": "Portfolio.jsx lines 7/20/33 define slugs gym-management/ai-assistant/analytics-dashboard; portfolio-card-iron-ledger etc. count=0.",
+      "priority": "LOW"
+    }
+  ],
+  "action_items": [
+    "Confirm intended portfolio slugs (current code aligns with original PRD 'Gym Management Software, Personal AI Assistant, Flexible Analytics Dashboard'). If the review-request slugs (iron-ledger/sable/prism-analytics) are the desired canonical names, update Portfolio.jsx entries."
+  ],
+  "success_rate": {"backend": "100%", "frontend": "100%"},
+  "retest_needed": false,
+  "full_testing_deferred": true
+}
