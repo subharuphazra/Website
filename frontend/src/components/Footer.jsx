@@ -61,7 +61,7 @@ export const Footer = () => {
 
         {/* Massive wordmark */}
         <div className="overflow-hidden pt-4 pb-2 border-t border-white/[0.06]">
-          <div className="font-display font-black tracking-tighter text-white/[0.06] text-[10vw] leading-[0.85] select-none whitespace-nowrap">
+          <div className="font-display font-black tracking-tighter text-white/[0.06] text-[7vw] leading-[0.85] select-none whitespace-nowrap">
             DOVE INFOTECH
           </div>
         </div>
