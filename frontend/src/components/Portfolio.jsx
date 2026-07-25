@@ -33,7 +33,7 @@ const PROJECTS = [
     slug: "analytics-dashboard",
     n: "03 / 03",
     year: "2023",
-    title: "Prism Analytics",
+    title: "Data Analytics",
     tagline: "Flexible Dashboard for Analysis",
     body:
       "A drag-and-drop analytics canvas for ops teams: connect any warehouse, compose custom charts, and share live dashboards without a data engineer.",
