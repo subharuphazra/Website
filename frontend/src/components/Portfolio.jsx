@@ -20,7 +20,7 @@ const PROJECTS = [
     slug: "ai-assistant",
     n: "02 / 03",
     year: "2025",
-    title: "Sable",
+    title: "F.R.I.D.A.Y",
     tagline: "Personal AI Assistant",
     body:
       "A voice-first personal AI that lives on desktop and mobile — remembers context, drafts emails, plans days, and calls tools with sub-second latency.",
