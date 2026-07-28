@@ -42,23 +42,19 @@ export const Nav = () => {
             className="flex items-center gap-2.5 group"
             aria-label="Dove Infotech home"
           >
-            <span
-              className="relative w-11 h-11 overflow-hidden ring-1 ring-emerald-400/50 shadow-[0_0_28px_rgba(0,208,132,0.45)] bg-white"
-              style={{ borderRadius: "42% 58% 62% 38% / 44% 40% 60% 56%" }}
-            >
-              <img
-                src="/logo.jpg"
-                alt="Dove Infotech logo"
-                className="absolute inset-0 w-full h-full object-cover"
-                style={{ filter: "hue-rotate(115deg) saturate(1.35) brightness(1.05) contrast(1.05)" }}
-              />
+            <span className="relative w-11 h-11 shrink-0">
               <span
                 aria-hidden
-                className="absolute inset-0 pointer-events-none"
+                className="absolute inset-0 rounded-full blur-md opacity-70"
                 style={{
                   background:
-                    "radial-gradient(circle at 30% 25%, rgba(255,255,255,0.35), transparent 55%)",
+                    "radial-gradient(circle, rgba(0,208,132,0.55), transparent 65%)",
                 }}
+              />
+              <img
+                src="/logo.png"
+                alt="Dove Infotech logo"
+                className="relative w-full h-full object-contain drop-shadow-[0_0_10px_rgba(0,208,132,0.45)]"
               />
             </span>
             <span className="font-display font-bold text-[15px] tracking-tight text-white">

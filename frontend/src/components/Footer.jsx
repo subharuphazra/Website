@@ -12,23 +12,19 @@ export const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-12 items-start pb-14">
           <div className="md:col-span-6">
             <div className="flex items-center gap-2.5 mb-6">
-              <span
-                className="relative w-12 h-12 overflow-hidden ring-1 ring-emerald-400/50 shadow-[0_0_28px_rgba(0,208,132,0.45)] bg-white"
-                style={{ borderRadius: "42% 58% 62% 38% / 44% 40% 60% 56%" }}
-              >
-                <img
-                  src="/logo.jpg"
-                  alt="Dove Infotech logo"
-                  className="absolute inset-0 w-full h-full object-cover"
-                  style={{ filter: "hue-rotate(115deg) saturate(1.35) brightness(1.05) contrast(1.05)" }}
-                />
+              <span className="relative w-12 h-12 shrink-0">
                 <span
                   aria-hidden
-                  className="absolute inset-0 pointer-events-none"
+                  className="absolute inset-0 rounded-full blur-md opacity-70"
                   style={{
                     background:
-                      "radial-gradient(circle at 30% 25%, rgba(255,255,255,0.35), transparent 55%)",
+                      "radial-gradient(circle, rgba(0,208,132,0.55), transparent 65%)",
                   }}
+                />
+                <img
+                  src="/logo.png"
+                  alt="Dove Infotech logo"
+                  className="relative w-full h-full object-contain drop-shadow-[0_0_10px_rgba(0,208,132,0.45)]"
                 />
               </span>
               <span className="font-display font-bold text-white text-lg">
