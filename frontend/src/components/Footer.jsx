@@ -11,15 +11,12 @@ export const Footer = () => {
       <div className="mx-auto max-w-[1400px] px-6 md:px-10">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-12 items-start pb-14">
           <div className="md:col-span-6">
-            <div className="flex items-center gap-2 mb-6">
-              <span className="relative w-9 h-9 rounded-full overflow-hidden">
-                <span
-                  className="absolute inset-0"
-                  style={{
-                    background:
-                      "radial-gradient(circle at 30% 30%, #A7F3D0 0%, #00D084 40%, #065F46 100%)",
-                    borderRadius: "42% 58% 60% 40% / 40% 45% 55% 60%",
-                  }}
+            <div className="flex items-center gap-2.5 mb-6">
+              <span className="relative w-11 h-11 rounded-full overflow-hidden ring-1 ring-emerald-400/50 shadow-[0_0_20px_rgba(0,208,132,0.35)] bg-white">
+                <img
+                  src="/logo.jpg"
+                  alt="Dove Infotech logo"
+                  className="absolute inset-0 w-full h-full object-cover"
                 />
               </span>
               <span className="font-display font-bold text-white text-lg">

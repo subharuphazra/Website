@@ -39,17 +39,14 @@ export const Nav = () => {
           <a
             href="#top"
             data-testid={NAV.logo}
-            className="flex items-center gap-2 group"
+            className="flex items-center gap-2.5 group"
             aria-label="Dove Infotech home"
           >
-            <span className="relative w-8 h-8 rounded-full bg-emerald-400/90 flex items-center justify-center overflow-hidden">
-              <span
-                className="absolute inset-0"
-                style={{
-                  background:
-                    "radial-gradient(circle at 30% 30%, #A7F3D0 0%, #00D084 40%, #065F46 100%)",
-                  borderRadius: "42% 58% 60% 40% / 40% 45% 55% 60%",
-                }}
+            <span className="relative w-10 h-10 rounded-full overflow-hidden ring-1 ring-emerald-400/50 shadow-[0_0_20px_rgba(0,208,132,0.35)] bg-white">
+              <img
+                src="/logo.jpg"
+                alt="Dove Infotech logo"
+                className="absolute inset-0 w-full h-full object-cover"
               />
             </span>
             <span className="font-display font-bold text-[15px] tracking-tight text-white">
